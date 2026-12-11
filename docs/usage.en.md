@@ -8,6 +8,10 @@
 2. Create a folder named `life-designer` inside `~/.agents/skills/` in your home directory. To use it in just one Codex project, place it in that project's `.agents/skills/life-designer/`. If the skill is already installed, update its existing folder.
 3. Copy `SKILL.md` and the `references/` folder into it. Keep `SKILL.md` beside `references/`, with `dialogue-examples.md` inside `references/`. For another Agent Skills client, follow its instructions for locating skills. [Codex skill locations](https://learn.chatgpt.com/docs/build-skills)
 
+## When to use it
+
+Use Life Designer when you want to compare directions for your future, understand the constraints you face, or find a low-cost first step. If your request could fit either skill, the assistant asks one question about what you want to explore before starting the interview.
+
 ## Begin the interview
 
 Enter the skill name in a Codex chat. You can request a language in the same message.
@@ -32,6 +36,14 @@ The assistant asks one question per turn, with six to nine main questions and sh
 The first stage may include an optional exercise imagining an ordinary future day if things stay as they are. The assistant will ask before starting. You can say “I’d like to skip that exercise.”
 
 The three paths begin with your current direction, a different direction if the first becomes unavailable, and a life you want to try when you set aside money and other people’s expectations for a moment. Describe ordinary work and personal life in each. The assistant helps you identify a starting point you can test.
+
+## Wrap up early and pick up later
+
+At the start or partway through, say “I only have ten minutes” or “Give me the one-page version from what we have so far.” If you want to wrap up now, the assistant uses what you have shared. If you have time to answer and one missing detail would change the next step, the assistant asks about that first.
+
+The one-page version covers what you know, what to clarify, one next step, and where to pick up.
+
+In the same chat, say “Let’s pick up from the one-page version.” In a new chat, paste the one-page version and ask to continue. The assistant starts with the next question in the summary.
 
 ## Use the blueprint
 
