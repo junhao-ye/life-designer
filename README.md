@@ -16,7 +16,12 @@
 
 ## 快速開始
 
-1. 下載這個儲存庫，依[繁體中文使用說明書](docs/usage.zh-Hant.md)安裝。
+1. 在 Codex 聊天中貼上以下指令，從 GitHub 安裝技能。
+
+   ```text
+   $skill-installer --repo junhao-ye/life-designer --ref main --path . --name life-designer --method download
+   ```
+
 2. 在 Codex 聊天中輸入 `$life-designer`。你可以在同一則訊息指定訪談與藍圖使用的語言。
 3. 從健康、工作、娛樂和愛的四項自評聊起。預留約三十到四十五分鐘，也可以分段繼續。
 

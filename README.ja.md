@@ -16,7 +16,12 @@
 
 ## すぐに始める
 
-1. このリポジトリをダウンロードし、[日本語の使い方ガイド](docs/usage.ja.md)に沿ってインストールします。
+1. Codex のチャットに次のコマンドを貼り付けて、GitHub からスキルをインストールします。
+
+   ```text
+   $skill-installer --repo junhao-ye/life-designer --ref main --path . --name life-designer --method download
+   ```
+
 2. Codex のチャットで `$life-designer` と入力します。同じメッセージで、対話と設計図に使う言語を指定できます。
 3. 健康、仕事、遊び、愛の四つを自己評価するところから始めます。目安は30〜45分で、途中で休んで同じチャットから再開できます。
 

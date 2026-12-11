@@ -16,7 +16,12 @@ An Agent Skill for exploring what to do with the next few years of your life. It
 
 ## Quick start
 
-1. Download this repository and follow the [English usage guide](docs/usage.en.md).
+1. Paste this command into a Codex chat to install the skill from GitHub.
+
+   ```text
+   $skill-installer --repo junhao-ye/life-designer --ref main --path . --name life-designer --method download
+   ```
+
 2. Enter `$life-designer` in Codex. You can specify the language of the interview and blueprint in the same message.
 3. Start by rating health, work, play, and love. Allow about 30–45 minutes and return to the same chat if you want to take a break.
 
