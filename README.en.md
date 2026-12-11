@@ -14,6 +14,8 @@ An Agent Skill for exploring what to do with the next few years of your life. It
 | What you take away | A *Personal Life Design Blueprint* with three five-year Odyssey Plans and questions to test for each. The Chinese edition runs 8,000–12,000 characters. | A *Personal Meaning Design Handbook* with everyday sources of meaning, a values compass, questions to live with, and relationships for growing together. The Chinese edition runs 5,000–7,000 characters. |
 | Next step | Take one small step this week, such as interviewing someone with relevant experience or arranging a hands-on trial lasting a day to a week. | Create one or two meaningful moments this month and try one to three exercises you can adapt to daily life. |
 
+If your request could fit either skill, the assistant asks one question about what you want to explore before starting the interview.
+
 ## Quick start
 
 1. Paste this command into a Codex chat to install the skill from GitHub.
@@ -26,6 +28,10 @@ An Agent Skill for exploring what to do with the next few years of your life. It
 3. Start by rating health, work, play, and love. Allow about 30–45 minutes and return to the same chat if you want to take a break.
 
 The blueprint maps what matters to you and what gives you energy. It includes three Odyssey Plans and small ways to test their assumptions, such as an interview, a short hands-on experience, or a first step you can take this week.
+
+## One-page version
+
+At the start or partway through, say “I only have ten minutes” or “Give me the one-page version now.” It captures what you know, what to clarify, one next step, and where to pick up.
 
 ## Documentation
 
