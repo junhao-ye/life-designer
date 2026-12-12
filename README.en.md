@@ -29,6 +29,10 @@ If your request could fit either skill, the assistant asks one question about wh
 
 The blueprint maps what matters to you and what gives you energy. It includes three Odyssey Plans and small ways to test their assumptions, such as an interview, a short hands-on experience, or a first step you can take this week.
 
+Choose English, Traditional Chinese, Simplified Chinese, or Japanese. The opening, questions, progress markers, and deliverables use your chosen language. You can switch languages and pick up where you left off.
+
+Each prototype spells out what to learn, what to try, what to notice, and how to decide whether to continue, adjust, or pause.
+
 ## One-page version
 
 At the start or partway through, say “I only have ten minutes” or “Give me the one-page version now.” It captures what you know, what to clarify, one next step, and where to pick up.

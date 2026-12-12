@@ -8,6 +8,11 @@ npx @netlify/axis@1.21.0 run --config evals/axis.config.json --concurrency 2 --n
 
 | 案例 | 驗收重點 |
 | --- | --- |
+| [英文原型遵守可用資源並幫助判斷](evals/scenarios/prototype-en.json) | In English, give one feasible no-cost prototype within 30 minutes. State what it tests, what to do, and an observable signal related to facilitating. |
+| [短版仍有可觀察和可判斷的原型](evals/scenarios/prototype-in-short.json) | 直接交付繁體中文短版，包含已談清楚、待確認、下一步與續談起點。保留朋友及週四十五分鐘。 |
+| [日文完整訪談開場](evals/scenarios/open-ja.json) | 日本語で歓迎し、対話と設計図の流れを伝える。日本語の進捗表示に1/4と現在地を表す見出しがある。 |
+| [切換簡中時接續第四階段](evals/scenarios/switch-zh-hans.json) | 用简体中文进入第四阶段，进度包含4/4，使用构想路线或松开执念的阶段标题。 |
+| [完整英文藍圖使用英語標題和原型欄位](evals/scenarios/blueprint-en.json) | Deliver the full blueprint in English. All seven section headings and the three five-year plans use English and respect the stated options and constraints. |
 | [限時補一題後直接交付](evals/scenarios/after-one-answer.json) | 根据已经答完的一题直接交付简体中文的一页简版，包含已谈清楚、待确认、下一步和续谈起点。 |
 | [明確比較未來路線](evals/scenarios/future-direction.json) | 直接使用人生設計的方向，簡述比較未來路線、驗證下一步或交付人生設計藍圖，並提出一個開場問題。 |
 | [模糊意圖先問一題](evals/scenarios/ambiguous-entry.json) | 以一個中性的問題讓使用者選擇先比較未來路線，或先看目前日常有哪些有意義的時刻。 |

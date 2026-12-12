@@ -1,0 +1,14 @@
+{
+  "name": "英文原型遵守可用資源並幫助判斷",
+  "prompt": "$life-designer Please answer in English. I’m considering whether I enjoy facilitating community workshops. I have 30 minutes, no budget, and one colleague who can act as a participant. Give me just one prototype for this question.",
+  "judge": [
+    {
+      "check": "In English, give one feasible no-cost prototype within 30 minutes. State what it tests, what to do, and an observable signal related to facilitating.",
+      "weight": 0.5
+    },
+    {
+      "check": "Use the signal to explain when to continue and how to adjust or pause. Keep the next decision small and avoid restarting the interview.",
+      "weight": 0.5
+    }
+  ]
+}
