@@ -22,6 +22,10 @@ $life-designer Help me explore several directions for the next few years. Interv
 
 The opening question asks you to give health, work, play, and love a score from 0 to 10. Start with how they feel today. The assistant will follow up on one score or example. Allow about 30–45 minutes. You can pause and resume in the same chat by saying “Let’s pick up where we stopped.”
 
+## Choose or change the language
+
+You can start with “Please use English for the interview and the final document.” Choose English, Traditional Chinese, Simplified Chinese, or Japanese for clarification, questions, progress markers, and both versions of the output. If you switch languages partway through, the assistant picks up at the same stage. You can also choose a different language just for the final document.
+
 ## Four stages of the interview
 
 The assistant asks one question per turn, with six to nine main questions and short follow-ups when details matter.
@@ -54,6 +58,17 @@ The Chinese-language blueprint is 8,000–12,000 characters. It covers your star
 - **Develop a prototype if you have a preference.** The blueprint adds one question for the quarter, something you can make within a month, small daily actions, and a boundary you want to keep.
 
 Use the phone prompt in the blueprint to pause at different points in the day and notice what kind of life your habits are leading toward. Bring what you learn back to the same chat to revise a plan.
+
+## Run a prototype and decide what to do next
+
+Use each prototype to answer one question. Check these four parts against the time and resources you have.
+
+- **What to learn.** Which uncertainty would change your next step?
+- **What to try.** Where and with whom will you try it, how much time or money will it take, and how will you start?
+- **What to notice.** Which specific change or experience would be useful evidence?
+- **How to decide.** What would make you continue, adjust the trial, or pause?
+
+To see whether you enjoy helping someone understand an exhibit, spend twenty minutes walking a friend through a photo of one. Notice when you feel most engaged, during the explanation or while answering questions. If the interaction makes you want another go, observe a tour. If preparing the story is what draws you in, try writing a short exhibit label.
 
 ## If the skill is missing
 

@@ -1,0 +1,14 @@
+{
+  "name": "完整英文藍圖使用英語標題和原型欄位",
+  "prompt": "$life-designer The four-stage interview is complete. Please write the full Personal Life Design Blueprint in English, at about 750 words. Health 7, work 5, play 6, love 8. I need to keep weekday income this year and weekend time for my parent. I value making difficult ideas clear. Planning lessons engages me, while scheduling many meetings drains me. I was stuck on the idea that I must quit to teach. I approve three five-year routes: move into training in my company, join a community education organization part-time, or organize public history classes in my neighborhood. I favor trying the first route. I can test a 20-minute lesson this week with a willing coworker. Use these as the source facts.",
+  "judge": [
+    {
+      "check": "Deliver the full blueprint in English. All seven section headings and the three five-year plans use English and respect the stated options and constraints.",
+      "weight": 0.5
+    },
+    {
+      "check": "Each concrete prototype, including any informational interview offered as a separate action, includes its question, feasible action, observable signal, and decision after the test. The selected first route has provisional follow-up rather than a binding recommendation.",
+      "weight": 0.5
+    }
+  ]
+}
